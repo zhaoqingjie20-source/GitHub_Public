@@ -1,0 +1,11 @@
+sample,min_pairs,n_pa,n_pairs
+carbon,1,1768,110096
+carbon,40,551,93135
+gpp,1,1195,75248
+gpp,5,938,74599
+gedi,1,1556,43250
+gedi,5,1029,42002
+joint,1,1007,29488
+joint,5,621,28633
+joint,40,159,22068
+historical_overlap,0,504,14641

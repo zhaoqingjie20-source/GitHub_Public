@@ -1,0 +1,2 @@
+cohort,n_pa,n_pairs,quota,offset,blocks,loss_mean,density_mean,difference,lo,hi,positive,directions,min,max
+carbon,551,93135,111,0,112,4.32183488172,14.20112476201,9.879289880288,7.608072715235,12.17323819939,40,40,7.049807185056,11.80821103785

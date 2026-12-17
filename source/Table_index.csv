@@ -1,0 +1,48 @@
+file,rows,columns,fields,sha256
+main/Fig1bc_loss.csv,3,9,metric | n_pa | n_pairs | blocks | offset | estimate | low | high | cohort,ea5c2793cb342d75607963bd3ec71a13b5d96e00b303f538688d4a8c636c6c63
+main/Fig1d_matching.csv,3,9,metric | n_pa | n_pairs | blocks | offset | estimate | low | high | cohort,45d64fd6a63c5754831c3a7792065cb9b2e07089bfda4e336266ad8952a7b76a
+main/Fig2ab_annual.csv,30,7,year | series | estimate | low | high | n_pa | n_pairs,cea14e0a67dc8d853ea3f411948dd0cb49a724c4276e055c57cc6ca29db4f409
+main/Fig2b_trends.csv,2,9,year_end | method | offset | n_pa | n_pairs | estimate | lo | hi | cohort,1db6425f57287f66e9db8b7a529fd17b36d1ec0c0e89dd805a0c87454b8d3e85
+main/Fig2c_carbon.csv,6,9,metric | n_pa | n_pairs | blocks | offset | estimate | low | high | cohort,a1ec3a2cfb0474d571170afce08ed3b3b99c74d5ac82feb4c15b9066b9ae42a0
+main/Fig2c_direction_counts.csv,9,7,cohort | exposure | sign | density_sign | n_pa | amount_higher | density_gap_decreased,36af04af389208950d78fb7340548e3796579b67bf2b5faa9244512558d864c5
+main/Fig2c_shares.csv,1,11,cohort | n_pa | n_pairs | amount | area | density | share_pct | lo | hi | nonpositive_denominator | narrow_pct,ee106b33a1eca2532a98326856a063c709901336b2ba86bbf54d1f81f959fd90
+main/Fig2d_counts.csv,10,2,group | n_pa,6a1f11621370b885a4f0c36e9c1a46b3c50e64722371c006f939f58fdaae488f
+main/Fig3_Fig4_correlations.csv,12,17,offset | x | target | adjusted | n_pa | n_pairs | blocks | regions | rho | r_within | rho_draws | rho_lo | rho_hi | within_draws | within_lo | within_hi | cohort,cb849283205b0a28a583fe22d29e298a1426a6990701eaa74daaf86ed1fe991b
+main/Fig3de_means.csv,2,9,metric | n_pa | n_pairs | blocks | offset | estimate | low | high | cohort,65151c58af9b67210ba13df919c8420dde8e91850cb4fa37737b9c4d9da3801b
+main/Fig3g_paired_comparison.csv,2,11,cohort | n_pa | n_pairs | offset | blocks | comparison | rho_density | rho_change | delta_rho | lo | hi,8679512791653617ed532730053ef27afc79387db4dfd3bb0fae4d0a2067044f
+main/Fig4_predictions.csv,12,21,cohort | target | model | km | n_pa | n_pairs | predictions | blocks | offset | loss | loss_lo | loss_hi | env | env_lo | env_hi | both | both_lo | both_hi | added | added_lo | added_hi,0290c50c84b0dd3f0cd156a63c29aa1357ad4aabf8bbfd2e65d320d748527f66
+main/Fig5a_coverage.csv,6,17,offset | target | n_pa | n_pairs | blocks | quota | hits | miss | coverage | lo | hi | expected_pct | expected_hits | loss_cut_ties | target_cut_ties | priority | cohort,c18f54969c80712c95d12b42ce736206a8970535d82d57de3bb03ce299fa2356
+main/Fig5b_directions.csv,40,8,cohort | rep | select_half | n_pa | quota | by_loss | by_density | difference,7184f2b163615554f0dc33db5f32a16c24ae58d239dab228814f3df82702499f
+main/Fig5b_summary.csv,1,15,cohort | n_pa | n_pairs | quota | offset | blocks | loss_mean | density_mean | difference | lo | hi | positive | directions | min | max,8c0721ac530820a6b15aff0def8d6e71cdaaa6246923d02f3b2999fc6f86e765
+main/Results2_group_comparison.csv,9,8,offset | category | n_pa | n_pairs | outcome | estimate | lo | hi,5385a8ebacf7ead5b76bb7ec77dc3f1217aab3459580bec7821edf6c49b50b5b
+supplementary/Carbon_on_restricted_pairs.csv,20,9,metric | n_pa | n_pairs | blocks | offset | estimate | low | high | support,2a807b985e417ea2c647f540b93bdb87459b6be37037b85163a1a5c747579e01
+supplementary/L4B_cross_section.csv,9,9,metric | n_pa | n_pairs | blocks | offset | estimate | low | high | sample,2202b4b5ced424b1bd962fb96410d141dc4977062d4700e7eaeea50ea6d6cf9a
+supplementary/L4B_weight_sensitivity.csv,3,11,method | n_pa | n_pairs | blocks | max_abs_smd | eff_areas | max_relative_weight | metric | estimate | lo | hi,5d91bc51e658043b2f7a50e2be19a17dd518eaf9aba4d981568b276802baac78
+supplementary/S13_coverage.csv,20,8,sample | n_pa | n_pairs | blocks | metric | estimate | low | high,c504e7022604b873e95d3509f7c2f9c8d2818e54b2d18a232bec57700fdff231
+supplementary/S3_windows.csv,20,7,offset | start | end | method | estimate | lo | hi,626fb5692e5eb58af75891d5a488f6758129ac6c25fdb7806a198ac0e23f481a
+supplementary/S4_types.csv,30,8,offset | category | n_pa | n_pairs | outcome | estimate | lo | hi,cf1fa0c7813f38c69a5ea9eb39d72194884b165e549fcccb9bd729f612e66757
+supplementary/SFig2.csv,10,4,sample | min_pairs | n_pa | n_pairs,01ae34797a7e5c19008d5b6ca5ecccd028f6d5175404fe905962944155ae3971
+supplementary/annual_coverage.csv,24,7,year | T_cells | C_cells | pairs_both | pairs_eligible | pairs_min5 | pa_min5_with_data,c2b1cebd04c6f7d996d2fb66ce54b313daa5487952b50c4958b0ad2d15450693
+supplementary/assoc.csv,38,17,offset | x | y | adjusted | n_pa | n_pairs | blocks | regions | rho | r_within | rho_draws | rho_lo | rho_hi | within_draws | within_lo | within_hi | cohort,bac2982f1a580ab6b9abfbc2ad56c4d5231d57299e968168759a106ce756fc52
+supplementary/aux_classes.csv,36,7,cohort | exposure | sign | density_sign | n_pa | amount_higher | density_gap_decreased,55f3d604a71672b350e8e3b24a9014b11d5422adf50b601afae98eedb9ae38a0
+supplementary/aux_contrasts.csv,22,9,metric | n_pa | n_pairs | blocks | offset | estimate | low | high | cohort,0e0e315997a41906854c3eb09081e145814371fe1332503e1ee96239d955c99d
+supplementary/aux_coverage95.csv,5,8,metric | n_pa | n_pairs | blocks | offset | estimate | low | high,1007a939800eb10eb21a80418b4332f96d2dfc46b93d6a7d87b27e20cd972fe6
+supplementary/aux_paired.csv,8,11,cohort | n_pa | n_pairs | offset | blocks | comparison | rho_density | rho_change | delta_rho | lo | hi,d08b55a2293fad0930545385e84690433a3d479eabbe5bdf39df81fd80176ee0
+supplementary/aux_purity.csv,105,10,endpoint | min_100m_retained_fraction | min_1km_retained_ha_after_filter | n_pa | n_pairs | blocks | metric | estimate | low | high,4ff03d1d99843995add9d587976986b47cb3450e711d93d43a54712b7d0eb8c8
+supplementary/aux_threshold.csv,108,7,cohort | min_pairs | n_pa | n_pairs | target | mean | rho_with_loss,d0c7c024156d025382a607128f2357a7e66fd11279bf076943803862134d0a7c
+supplementary/aux_weight_and_minimum_pairs.csv,96,12,endpoint | min_pairs | n_pa | n_pairs | blocks | weight | period | years | metric | estimate | low | high,016633379ca97cddbeb8ebbd4b621c260078298e090abf839c074398ac391774
+supplementary/balance_15.csv,240,11,cohort | support | minimum_pairs | n_pa | n_pairs | unit | variable | protected | control | smd | smd_population,0173a22f285f243c3a59d514975ee080a207954b549df145b6c6379b415cead3
+supplementary/directions.csv,80,8,cohort | rep | select_half | n_pa | quota | by_loss | by_density | difference,b31a8cd6393db93877a24d5bc6724b5eb693fe67aa8bf656cc756a79973133f9
+supplementary/error.csv,384,19,cohort | target | model | km | n_pa | n_pairs | predictions | blocks | offset | predictors | MSE | MSE_lo | MSE_hi | RMSE | RMSE_lo | RMSE_hi | MAE | MAE_lo | MAE_hi,aabf84a0d09bfcddaaee4e72a884e446e4ac81ca90682337297010cc0615bfce
+supplementary/gpp_pair_calibration.csv,48,14,minimum_pairs | n_pa | n_pairs | offset | blocks | n_bootstrap | adjustment | outcome | estimate | lo | hi | delta | delta_lo | delta_hi,a85b14f5c129d5f56946a9130f83a454dae452158f9dd60a389d684bdd35be06
+supplementary/lists.csv,24,17,offset | target | n_pa | n_pairs | blocks | quota | hits | miss | coverage | lo | hi | expected_pct | expected_hits | loss_cut_ties | target_cut_ties | priority | cohort,2eb5c3a98f5fd59bd2137fcc9371925510dc8dd00d26e8709be7fcffb8c98d9d
+supplementary/means.csv,264,9,metric | n_pa | n_pairs | blocks | offset | estimate | low | high | cohort,6afb08abfb2c8226a7cc37605823664643e4d89c5cb417f5a9c7c8e6936e602f
+supplementary/no_loss.csv,18,8,offset | n_pa | n_pairs | blocks | metric | estimate | lo | hi,eba1dafdfac0c62a66c991c88b53380823206b9329870ca25dd87613cf7e3415
+supplementary/pa_rank.csv,56,14,cohort | n_pa | n_pairs | blocks | offset | n_bootstrap | adjustment | target | rho | lo | hi | delta | delta_lo | delta_hi,a4c50e0a25f6ddc77d73ed19cf852f89628e67dc2093c61dbfc9b9f87cbbfec1
+supplementary/pa_regression.csv,120,14,cohort | n_pa | n_pairs | blocks | offset | n_bootstrap | adjustment | outcome | estimate | lo | hi | delta | delta_lo | delta_hi,6437afdba1e152f794c8acbd2b7cfa5ac74dbb064cf5bd4bbfc486aa8871fb69
+supplementary/prediction.csv,96,21,cohort | target | model | km | n_pa | n_pairs | predictions | blocks | offset | loss | loss_lo | loss_hi | env | env_lo | env_hi | both | both_lo | both_hi | added | added_lo | added_hi,1f2928f83356f8588227cb5976913bbd3a9e4f29d72eb328d98f408745281a6b
+supplementary/regional.csv,244,12,eco | offset | x | y | n_pa | n_pairs | blocks | rho | rho_draws | rho_lo | rho_hi | cohort,7dc042d3b56ae3109e83b97bdb93cb827a619ad8a4e439cb67bee07aeb395e10
+supplementary/split_summary.csv,4,15,cohort | n_pa | n_pairs | quota | offset | blocks | loss_mean | density_mean | difference | lo | hi | positive | directions | min | max,fc188e55ac35d4dd897ef2d37224711cf99f5dfcc33dd7a142d428f694bd4aaa
+supplementary/trajectory_means.csv,184,12,start | end | offset | blocks | sample | n_pa | n_pairs | metric | estimate | low | high | draws,bce1212a6b3520565af1c116e9eda9aa9eb8706f60af36794235b0b84e6f2c6c
+supplementary/trajectory_paths.csv,66,12,start | end | offset | blocks | group | parent | count | denominator | percent | low | high | draws,e88caec89fa18bac7b0c12bba28666725235c3f432d542dc32bac05cf22d9f87
+supplementary/trends.csv,32,9,year_end | method | offset | n_pa | n_pairs | estimate | lo | hi | cohort,997675a714d945d2cca028a4e002aee2e11295e6fc742969641e5fa78844bb28

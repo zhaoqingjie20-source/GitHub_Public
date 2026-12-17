@@ -1,0 +1,11 @@
+group,n_pa
+all,1768
+lower_loss,1334
+positive_start,862
+nonpositive_start,472
+positive_both,714
+positive_to_nonpositive,148
+nonpositive_to_positive,74
+nonpositive_both,398
+narrower,446
+wider,268

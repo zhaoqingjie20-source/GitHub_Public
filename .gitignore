@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+results/
+Figures/
+.DS_Store
+Thumbs.db
+data/*
+!data/README.md
+source/areas/
+source/main/sites_*.csv
+source/main/Fig1a_map.png
+*.parquet
+*.npz
+*.zip

@@ -1,0 +1,10 @@
+cohort,exposure,sign,density_sign,n_pa,amount_higher,density_gap_decreased
+carbon,fraction,1,1,795,795,449
+carbon,fraction,1,0,0,0,0
+carbon,fraction,1,-1,547,27,391
+carbon,fraction,0,1,11,11,5
+carbon,fraction,0,0,0,0,0
+carbon,fraction,0,-1,10,0,9
+carbon,fraction,-1,1,180,175,76
+carbon,fraction,-1,0,0,0,0
+carbon,fraction,-1,-1,225,0,165

@@ -1,0 +1,4 @@
+* -text
+*.parquet binary
+*.npz binary
+*.png binary
